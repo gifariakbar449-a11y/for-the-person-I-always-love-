@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Talita Amirahh 🤍</title>
+
+<style>
+:root{
+  --dark:#2b0a12;
+  --soft:#7a1f2c;
+  --rose:#b23a48;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI',sans-serif;
+}
+
+body{
+  background:linear-gradient(180deg,var(--dark),var(--soft));
+  height:100vh;
+  overflow:hidden;
+  color:#f7eaea;
+}
+
+/* music hidden */
+audio{display:none}
+
+/* slider */
+.slider{
+  position:relative;
+  width:100%;
+  height:100%;
+}
+
+.slide{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  opacity:0;
+  transform:translateY(30px) scale(0.96);
+  transition:2.2s ease;
+}
+
+.slide.active{
+  opacity:1;
+  transform:translateY(0) scale(1);
+  z-index:2;
+}
+
+/* card */
+.card{
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(14px);
+  border-radius:26px;
+  padding:34px 26px;
+  max-width:420px;
+  width:88%;
+  text-align:center;
+  box-shadow:0 25px 60px rgba(0,0,0,0.6);
+}
+
+/* text */
+h1{
+  font-size:26px;
+  margin-bottom:10px;
+  color:#ffe9ed;
+}
+
+p{
+  font-size:15px;
+  line-height:1.85;
+  margin-bottom:16px;
+  color:#f3dede;
+}
+
+/* animations per slide */
+.fade{animation:fade 2s}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+
+.up{animation:up 2s}
+@keyframes up{from{transform:translateY(60px)}to{transform:translateY(0)}}
+
+.zoom{animation:zoom 2s}
+@keyframes zoom{from{transform:scale(0.85)}to{transform:scale(1)}}
+
+.left{animation:left 2s}
+@keyframes left{from{transform:translateX(-60px)}to{transform:translateX(0)}}
+
+.right{animation:right 2s}
+@keyframes right{from{transform:translateX(60px)}to{transform:translateX(0)}}
+
+.blur{animation:blur 2s}
+@keyframes blur{from{filter:blur(10px)}to{filter:blur(0)}}
+
+.heartBeat{animation:heart 2.5s}
+@keyframes heart{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.08)}
+  100%{transform:scale(1)}
+}
+
+/* roses */
+.rose{
+  position:absolute;
+  font-size:22px;
+  opacity:0.4;
+  animation:float 22s linear infinite;
+}
+@keyframes float{
+  0%{transform:translateY(110vh)}
+  100%{transform:translateY(-150vh)}
+}
+
+/* button */
+button{
+  margin-top:10px;
+  padding:12px 26px;
+  border:none;
+  border-radius:30px;
+  background:#ffe9ed;
+  color:#7a1f2c;
+  font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="romantis.mp3" type="audio/mpeg">
+</audio>
+
+<div class="rose" style="left:15%">🌹</div>
+<div class="rose" style="left:35%">🌹</div>
+<div class="rose" style="left:55%">🌹</div>
+<div class="rose" style="left:75%">🌹</div>
+
+<div class="slider">
+
+<div class="slide active fade">
+  <div class="card">
+    <h1>Talita Amirahh</h1>
+    <p>
+      Aku nulis ini di suasana yang tenang,  
+      saat pikiranku pelan-pelan berhenti,  
+      dan namamu muncul paling awal.
+    </p>
+  </div>
+</div>
+
+<div class="slide up">
+  <div class="card">
+    <p>
+      Aku sadar aku nggak selalu jadi orang  
+      yang paling paham cara menjaga perasaanmu,  
+      dan itu salahku.
+    </p>
+  </div>
+</div>
+
+<div class="slide zoom">
+  <div class="card">
+    <p>
+      Maaf kalau aku pernah bikin kamu  
+      ngerasa sendirian,  
+      padahal seharusnya kamu ditemani.
+    </p>
+  </div>
+</div>
+
+<div class="slide left">
+  <div class="card">
+    <p>
+      Aku belajar,  
+      bahwa mencintai bukan soal kata manis,  
+      tapi tentang hadir dan peduli.
+    </p>
+  </div>
+</div>
+
+<div class="slide right">
+  <div class="card">
+    <p>
+      Terima kasih karena kamu masih bertahan,  
+      meski mungkin hatimu sempat lelah.
+    </p>
+  </div>
+</div>
+
+<div class="slide blur">
+  <div class="card">
+    <p>
+      Kamu itu kuat,  
+      bahkan saat kamu ngerasa rapuh,  
+      dan itu indah.
+    </p>
+  </div>
+</div>
+
+<div class="slide up">
+  <div class="card">
+    <p>
+      Tolong jangan pernah ngerasa kamu kurang,  
+      dunia kadang kejam,  
+      tapi kamu tetap berharga.
+    </p>
+  </div>
+</div>
+
+<div class="slide heartBeat">
+  <div class="card">
+    <p>
+      Kalau suatu hari kamu capek,  
+      berhentilah sebentar,  
+      kamu pantas beristirahat.
+    </p>
+  </div>
+</div>
+
+<div class="slide zoom">
+  <div class="card">
+    <p>
+      Aku nggak berani janji berlebihan,  
+      tapi aku selalu berharap  
+      kamu baik-baik saja.
+    </p>
+  </div>
+</div>
+
+<div class="slide fade">
+  <div class="card">
+    <p>
+      Entah aku ada atau tidak di hidupmu nanti,  
+      semoga kamu selalu merasa dicintai,  
+      dengan cara yang lembut.
+    </p>
+    <button onclick="alert('Terima kasih sudah membaca 🤍')">
+      Dari hati yang tenang
+    </button>
+  </div>
+</div>
+
+</div>
+
+<script>
+let slides=document.querySelectorAll('.slide');
+let i=0;
+setInterval(()=>{
+  slides[i].classList.remove('active');
+  i=(i+1)%slides.length;
+  slides[i].classList.add('active');
+},11000); // diperlambat
+</script>
+
+</body>
+</html>
